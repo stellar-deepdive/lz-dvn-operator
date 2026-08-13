@@ -1,0 +1,12 @@
+target/
+node_modules/
+dist/
+*.log
+
+# Never commit signer or admin key material.
+.env
+.env.*
+*.secret
+*.pem
+*.key
+secrets/

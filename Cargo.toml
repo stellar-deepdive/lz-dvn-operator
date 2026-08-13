@@ -1,0 +1,7 @@
+[workspace]
+resolver = "2"
+members = ["verification-core", "workers", "chain-evm", "operator", "signer-remote"]
+
+[profile.release]
+opt-level = "z"
+lto = true

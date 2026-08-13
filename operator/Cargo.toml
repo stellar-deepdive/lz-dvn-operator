@@ -1,0 +1,19 @@
+[package]
+name = "dvn-operator"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "dvn-operator"
+path = "src/main.rs"
+
+[dependencies]
+verification-core = { path = "../verification-core" }
+workers = { path = "../workers" }
+chain-evm = { path = "../chain-evm" }
+signer-remote = { path = "../signer-remote" }
+async-trait = "0.1"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "time", "signal", "io-util", "sync"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+hex = "0.4"
